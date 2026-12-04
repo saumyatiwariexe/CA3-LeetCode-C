@@ -6,8 +6,9 @@ int* runningSum(int* nums, int numsSize, int* returnSize) {
     *returnSize = numsSize;
 
     for (int i = 0; i < numsSize; i++) {
-        sum += nums[i];
+        sum = sum+nums[i];
         ans[i] = sum;
     }
     return ans;
+
 }
