@@ -1,8 +1,10 @@
-// 268 Missing Number
-#include <stdlib.h>
-#include <stdio.h>
-#include <string.h>
-#include <stdbool.h>
-#include <ctype.h>
+int missingNumber(int* nums, int numsSize) {
+    int expectedSum = numsSize * (numsSize + 1) / 2;
+    int actualSum = 0;
 
-int missingNumber(int* nums,int numsSize){int missing=numsSize;for(int i=0;i<numsSize;i++)missing+=i-nums[i];return missing;}
+    for (int i = 0; i < numsSize; i++) {
+        actualSum += nums[i];
+    }
+
+    return expectedSum - actualSum;
+}
